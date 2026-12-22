@@ -1,0 +1,20 @@
+{
+  "name": "eclipse-local",
+  "version": "1.0.0",
+  "description": "Local circumstances of a solar eclipse for any place, and exact moon phases. Zero dependencies, runs in the browser and in Node.",
+  "keywords": ["eclipse", "solar-eclipse", "besselian-elements", "moon", "moon-phase", "astronomy", "2027"],
+  "homepage": "https://github.com/Dr3eamstream/eclipse-local#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Dr3eamstream/eclipse-local.git" },
+  "bugs": "https://github.com/Dr3eamstream/eclipse-local/issues",
+  "license": "MIT",
+  "author": "Dreaming Zodiac (https://www.dreamingzodiac.com)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "npm run build && node --test test/*.test.js", "prepublishOnly": "npm test" },
+  "devDependencies": { "typescript": "^5.9.0" }
+}
